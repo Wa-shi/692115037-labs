@@ -2,7 +2,7 @@
 // Run:  npm start
 import { menu } from "./data/menu.js";
 import { orders } from "./data/orders.js";
-import { menuLine, orderTotal, averageOrder } from "./src/cafe.js";
+import { menuLine, orderTotal, averageOrder, itemsWithTag } from "./src/cafe.js";
 
 console.log("=== Kad Café menu ===");
 menu.forEach((item) => console.log(menuLine(item)));
@@ -20,3 +20,5 @@ console.log(`Total sales: ${total} THB`);
 console.log(`Average order: ${averageOrder(orders, menu)} THB`);
 
 // TODO (Part D): print the result of your own function (see the lab sheet).
+console.log("\n=== Spicy items ===");
+itemsWithTag(menu, "spicy").forEach((name) => console.log(name));

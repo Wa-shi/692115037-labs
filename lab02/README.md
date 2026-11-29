@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _Watcharachai_ |
-| **Nickname** | _Washi_ |
-| **Student ID** | _692115037_ |
+| **Name** | Watcharachai |
+| **Nickname** | Washi |
+| **Student ID** | 692115037 |
 | **Section** | 701 |
 
 ## How to run
@@ -18,15 +18,15 @@ npm start        # Part D — the daily report
 
 ## My own function (Part D)
 
-`itemsWithTag(menu, tag)` returns the names of the menu items that have the given tag.
-It uses `filter` (with `includes`) to keep only the items whose `tags` contain the tag,
-then `map` to turn each item into its name.
+itemsWithTag(menu, tag) returns the names of the menu items that have the given tag.
+It uses filter (with includes) to keep only the items whose tags contain the tag,
+then map to turn each item into its name.
 
 ## What I learned today
 
-I use `map` to change every item into something else, like menu items into names,
-and `filter` to keep only the items I need. I use `find` to get one item by its id,
-and `reduce` to combine a whole array into one value, like the total sales of the day.
+I use map to change every item into something else, like menu items into names,
+and filter to keep only the items I need. I use find to get one item by its id,
+and reduce to combine a whole array into one value, like the total sales of the day.
 
 ## AI-use statement
 I used Claude to explain JavaScript concepts and error messages, and to help me
