@@ -40,4 +40,4 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 
 ## AI-use statement
 
-I used Claude (AI) in this lab. It gave me the fixes for the five warm-up bugs and example code for Tasks 1–8 in app.js, and explained each line in Thai. It also helped me debug why Task 8 failed (my DELETE route was below the 404 handler) and wrote a draft of this README. I typed the code into my files, ran npm run warmup and npm test myself, and checked that I can explain each route.
+I used Claude (AI) in this lab. It gave me the fixes for the five warm-up bugs and example code for Tasks 1–8 in app.js, and explained each line in Thai. It also helped me debug why Task 8 failed (my DELETE route was below the 404 handler) and wrote a draft of this README. I typed the code into my files, ran npm run warmup and npm test with myself for anathor knowlage i lerned form KONGRAKSYAM in you tube for understude some therory of this work like node js ,for now i just can explain harf of each route but i will try for better soon.
