@@ -21,7 +21,10 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 | Address | Template | Data it gets |
 |---|---|---|
 | `/` | `home.ejs` | `title`, `shop` |
-| _add one row for each of your routes_ | | |
+| `/menu` | `menu.ejs` | `title`, `items` |
+| `/menu/:id` | `item.ejs` | `title`, `item` |
+| `/about` | `about.ejs` | `title`, `shop` |
+| any other address | `404.ejs` | `title` |
 
 ## Screenshot
 
@@ -29,10 +32,18 @@ _Take a screenshot of your /menu page: save it as `screenshot.png` in lab05 and 
 
 ![My Kad Café menu page](screenshot.png)
 
+![My Kad Café home page](screenshot2.png)
+
 ## What I learned today
 
-_Write 2–3 sentences in your own words: what is the difference between `<% %>`, `<%= %>` and `<%- %>`? Why do we use partials?_
+| Tag | What it does | In my work |
+|---|---|---|
+| `<% %>` | Runs code and shows nothing on the page | Loops over the menu and checks if an item is sold out, in `menu.ejs` |
+| `<%= %>` | Shows a value and turns any HTML in it into plain text, so it is safe | `<%= shop.branch %>` in `about.ejs` |
+| `<%- %>` | Puts raw HTML into the page without changing it, so I only use it with include | `<%- include("partials/head") %>` |
+
+We use partials because every page has the same header and footer, so we write them only once. When I added the About link, I changed only header.ejs and it showed on every page.
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+Same with in anather work , to explan what the diffenrent part of code done . what ,when, why, for, to understude. 
